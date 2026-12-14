@@ -46,7 +46,7 @@ export default class App extends Component {
             ))}
           </section>
         </main>
-        <footer className="mt-auto bg-black/60 py-4 text-center text-white">
+        <footer className="mt-auto w-full bg-black/60 py-4 text-center text-white">
   <p className="font-semibold">
     Học viên: Trần Văn Hạnh
   </p>
