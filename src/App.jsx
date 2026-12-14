@@ -46,7 +46,15 @@ export default class App extends Component {
             ))}
           </section>
         </main>
-        <footer className="pb-5 text-center text-sm text-white">Học viên: Trần Văn Hạnh</footer>
+        <footer className="mt-auto bg-black/60 py-4 text-center text-white">
+  <p className="font-semibold">
+    Học viên: Trần Văn Hạnh
+  </p>
+
+  <p className="mt-1 text-sm text-gray-300">
+    CyberSoft – ReactJS – Buổi 2: State & SetState
+  </p>
+</footer>
       </div>
     );
   }
