@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Đặt kính theo tỷ lệ ảnh người mẫu để tự co giãn trên điện thoại. */
+.glasses-overlay {
+  position: absolute;
+  width: 52%;
+  left: 50%;
+  top: 26.5%;
+  transform: translateX(-50%);
+  opacity: 0.85;
+  pointer-events: none;
+}
