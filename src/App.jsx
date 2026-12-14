@@ -31,9 +31,9 @@ export default class App extends Component {
   render() {
     const { selectedGlass } = this.state;
     return (
-      <div className="min-h-screen bg-cover bg-center" style={{ backgroundImage: `linear-gradient(rgba(0,0,0,.38),rgba(0,0,0,.38)), url(${asset('background.jpg')})` }}>
+      <div className="min-h-screen flex flex-col bg-cover bg-center" style={{ backgroundImage: `linear-gradient(rgba(0,0,0,.38),rgba(0,0,0,.38)), url(${asset('background.jpg')})` }}>
         <header className="bg-black/60 py-6 text-center text-xl font-semibold text-white">TRY GLASSES APP ONLINE</header>
-        <main className="mx-auto max-w-5xl px-4 py-8">
+        <main className="mx-auto w-full max-w-5xl flex-1 px-4 py-8">
           <div className="mx-auto grid max-w-3xl grid-cols-2 justify-items-center gap-5 sm:gap-16">
             <Model glass={selectedGlass || glasses[6]} showInfo />
             <Model glass={selectedGlass} />
